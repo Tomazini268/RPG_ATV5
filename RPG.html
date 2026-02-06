@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de personagem</title>
+</head>
+<body>
+    <h3>Criação de Personagem</h3>
+    <form name="FormConcatena" action="" method="post">
+        <p>Digite o nome do seu personagem: <input type="text" name="f_nome"/><p>
+         <p>Escolha a classe: <input type="text" name="sobrenome"/><p>
+            <p>Escolha a principal habilidade: <input type="text" name="f_sobrenome"/><p></p>
+               
+     </form>
+
+     <!-- Classes -->
+     <select id="classes" multiple size="6" style="width: 150px;">
+     <option value="Bárbaro">Bárbaro</option>
+     <option value="Paladin">Paladino</option>
+     <option value="Mago">Mago</option>
+     <option value="Bardo">Bardo</option>
+     <option value="Curandeiro">Curandeiro</option>
+     <option value="Samurai">Samurai</option>
+     </select>
+
+     <!-- Habilidade -->
+      <select id="habilidades" multiple size="6" style="width: 150px;">
+      <option value="Fúria Ancestral">Fúria Ancestral</option>
+      <option value="Aura da Fé">Aura da Fé</option>
+      <option value="Explosão Etérea">Explosão Etérea</option>
+      <option value="Melodia Encatadora">Melodia Encantadora</option>
+      <option value="Cura Divina">Cura Divina</option>
+      <option value="Golpe da Lua Crescente">Golpe da Lua Crescente</option>
+      </select>
+      <br>
+       <input type="button" name="btn_concatena" value="Confirmar" onclick="jojo()" />
+            <input type="reset" name="btn_cancela" value="Cancelar" />
+            <script src="RPG.js">
+
+            </script>
+</body>
+</html>
